@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+session.json
+database/reels.xlsx
+database/pending.xlsx
+database/pendientes.xlsx
+downloads/
+manual_mix
+*.log
